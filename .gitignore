@@ -1,7 +1,14 @@
-
+# Python virtual environment
 .venv/
+
+# Python cache files
 __pycache__/
 .pytest_cache/
 *.pyc
+*.pyo
+
+# Database
 monitoring.db
+
+# Environment variables and secrets
 .env
